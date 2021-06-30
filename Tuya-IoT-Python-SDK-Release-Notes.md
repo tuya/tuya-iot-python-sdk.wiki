@@ -1,0 +1,21 @@
+## V0.3.0
+
+### Release date
+
+2021.06.30
+
+### Important
+
+Breaking changes, New Tuya IoT Projects created after 2021-05-21 must use v0.3.0 or later.
+
+### New features
+
+- Format method naming
+- Update Open API sign algorithm
+- Update log system to python logging
+- Update sample
+- Fix MQTT reconnect issue
+
+<div>
+        &copy; 2014 - 2021 Tuya Inc. All Rights Reserved.
+</div>
