@@ -1,4 +1,15 @@
-## V0.3.0
+## v0.4.0
+
+### Release date
+
+2021.07.23
+
+### New features
+
+- Add platform_url param in token
+- Add Smart home scenes
+
+## v0.3.0
 
 ### Release date
 
