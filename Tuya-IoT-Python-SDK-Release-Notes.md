@@ -1,3 +1,14 @@
+## v0.4.1
+
+### Release date
+
+2021.08.04
+
+### New features
+
+- Hide sensitive info in the log
+- Modify _on_message to on_message in TuyaDeviceManger
+
 ## v0.4.0
 
 ### Release date
