@@ -1,3 +1,16 @@
+## v0.5.0
+
+### Release date
+
+2021.09.29
+### Change
+[update] "login" method changed to "connect"
+[update] "ProjectType" changed to "AuthType"
+[add] Added infrared devices capabilities support
+
+### Thanks
+- Jhonattan-Souza for infrared devices
+
 ## v0.4.1
 
 ### Release date
